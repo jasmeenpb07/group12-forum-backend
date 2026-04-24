@@ -1,0 +1,24 @@
+info:
+  name: Update Comment
+  type: http
+  seq: 15
+
+http:
+  method: PUT
+  url: http://localhost:5000/api/comments/69e121aae609ade968ddf019
+  headers:
+    - name: Authorization
+      value: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY5ZTExYmMxOWZiZjY2MWQ2YzY5OWI1NiIsInJvbGUiOiJ1c2VyIiwiaWF0IjoxNzc2MzYwMzkzLCJleHAiOjE3NzY0NDY3OTN9.36GM3SZk26jNK3pnlj1MObxAXPllWgRAX5NSlnU2tgk
+  body:
+    type: json
+    data: |-
+      {
+        "text":"Awesome Post"
+      }
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5

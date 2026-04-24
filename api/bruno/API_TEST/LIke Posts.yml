@@ -1,0 +1,18 @@
+info:
+  name: LIke Posts
+  type: http
+  seq: 17
+
+http:
+  method: PUT
+  url: http://localhost:5000/api/posts/like/69e11be39fbf661d6c699b57
+  headers:
+    - name: Authorization
+      value: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY5ZTExYmMxOWZiZjY2MWQ2YzY5OWI1NiIsInJvbGUiOiJ1c2VyIiwiaWF0IjoxNzc2MzYwMzkzLCJleHAiOjE3NzY0NDY3OTN9.36GM3SZk26jNK3pnlj1MObxAXPllWgRAX5NSlnU2tgk
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
